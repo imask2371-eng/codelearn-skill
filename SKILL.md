@@ -35,3 +35,23 @@ Use existing:
 Do not create a completely different visual style.
 Do not invent new colors when existing design tokens are available.
 Always prioritize the existing Figma Design System.
+## Reference Files
+
+Read and follow these reference files when creating or modifying CodeLearn interfaces:
+
+- `references/colors.md` — color palette and usage.
+- `references/typography.md` — typography rules.
+- `references/spacing-radius.md` — spacing and border radius.
+- `references/icons.md` — icon usage.
+- `references/components.md` — reusable UI components and states.
+- `references/layout-rules.md` — page layout and alignment.
+- `references/ux-rules.md` — usability and accessibility.
+- `references/responsive-rules.md` — responsive design rules.
+
+## Instructions for Claude
+
+1. Read the relevant reference files before designing.
+2. Follow the existing CodeLearn Figma Design System.
+3. Reuse existing components and styles.
+4. Keep all pages visually consistent.
+5. Do not invent design tokens when existing ones are available.
