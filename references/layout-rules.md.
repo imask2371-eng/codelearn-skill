@@ -1,0 +1,33 @@
+# CodeLearn Layout Rules
+
+## General Layout
+- Keep the interface clean, simple, and easy to navigate.
+- Follow the existing Figma layouts.
+- Maintain consistent alignment and spacing.
+- Use the existing grid and layout components.
+
+## Desktop Layout
+- Main design width: 1440px.
+- Keep content properly aligned.
+- Use consistent margins and padding.
+- Avoid unnecessary visual elements.
+
+## Page Structure
+- Header: place navigation and user actions.
+- Sidebar: use for main platform navigation.
+- Main Content: display courses, lessons, and learning materials.
+- Footer: use when required by the page design.
+
+## Alignment
+- Align elements consistently.
+- Keep related elements grouped together.
+- Maintain visual hierarchy between sections.
+
+## Consistency
+- Reuse existing layout patterns.
+- Keep the same structure across similar pages.
+- Follow the original Figma Design System.
+
+## Important
+Do not create a new layout style without a reason.
+Always prioritize existing CodeLearn Figma designs.
