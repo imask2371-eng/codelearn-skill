@@ -1,0 +1,31 @@
+# CodeLearn Icons
+
+## Icon Style
+
+CodeLearn интерфейсінде иконкалар бір стильде қолданылуы керек.
+
+## Main Icons
+
+- Home — басты бет
+- BookOpen — курстар
+- Play — сабақты бастау
+- Search — іздеу
+- User — профиль
+- Settings — баптаулар
+- Bell — хабарламалар
+- CheckCircle — аяқталған тапсырма
+- Lock — жабық контент
+- Menu — навигация
+
+## Usage Rules
+
+- Бір интерфейсте әртүрлі иконка стильдерін араластырмау.
+- Иконкалардың өлшемдерін бірізді сақтау.
+- Иконкаларды мағынасына сәйкес қолдану.
+- Иконканың түсі дизайн жүйесіндегі түстерге сәйкес болуы керек.
+- Figma-дағы дайын иконкаларды бірінші кезекте пайдалану.
+
+## Important
+
+Do not replace existing Figma icons without a reason.
+Follow the original CodeLearn icon style.
