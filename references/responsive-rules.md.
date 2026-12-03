@@ -1,0 +1,34 @@
+# CodeLearn Responsive Rules
+
+## General
+- Make layouts adaptable to different screen sizes.
+- Keep the interface readable and easy to use.
+- Preserve the original CodeLearn visual style.
+
+## Desktop
+- Main design width: 1440px.
+- Use the existing desktop layout.
+- Keep the sidebar and main content properly aligned.
+
+## Tablet
+- Adjust content width to fit the screen.
+- Reduce unnecessary spacing when needed.
+- Keep navigation accessible.
+- Avoid horizontal scrolling.
+
+## Mobile
+- Use a single-column layout when appropriate.
+- Adapt navigation for smaller screens.
+- Make buttons and form controls easy to tap.
+- Keep text readable.
+- Avoid content overflow.
+
+## Images and Cards
+- Scale images proportionally.
+- Adapt card widths to available space.
+- Keep consistent spacing between elements.
+
+## Important
+- Do not change the visual identity of CodeLearn.
+- Use existing Figma components and styles.
+- Check layouts at different screen sizes.
